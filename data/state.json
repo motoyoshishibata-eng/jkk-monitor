@@ -1,18 +1,6 @@
 {
-  "last_checked_at": "2026-12-02T02:15:45.810872",
-  "known_listings": {
-    "jkk:4080070_0000": {
-      "name": "トミンハイム小金井中町",
-      "room": "0000",
-      "rent": 114100,
-      "address": "小金井市",
-      "layout": "1LDK",
-      "area_m2": 56.12,
-      "url": "https://jhomes.to-kousya.or.jp/search/jkknet/service/akiyaJyoukenStartInit",
-      "jkk_id": "4080070_0000",
-      "first_seen_at": "2026-12-02T01:43:49.836331"
-    }
-  },
+  "last_checked_at": "2026-12-02T02:24:44.498793",
+  "known_listings": {},
   "consecutive_failures": 0,
   "failure_notified": false
 }
