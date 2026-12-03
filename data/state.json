@@ -1,6 +1,29 @@
 {
-  "last_checked_at": "2026-12-03T02:15:24.539496",
-  "known_listings": {},
+  "last_checked_at": "2026-12-03T02:23:54.459373",
+  "known_listings": {
+    "jkk:4080020_0000": {
+      "name": "小金井貫井",
+      "room": "0000",
+      "rent": 42300,
+      "address": "小金井市",
+      "layout": "2K",
+      "area_m2": 32.85,
+      "url": "https://jhomes.to-kousya.or.jp/search/jkknet/service/akiyaJyoukenStartInit",
+      "jkk_id": "4080020_0000",
+      "first_seen_at": "2026-12-03T02:22:56.281705"
+    },
+    "jkk:4080020_0001": {
+      "name": "小金井貫井",
+      "room": "0001",
+      "rent": 42300,
+      "address": "小金井市",
+      "layout": "2K",
+      "area_m2": 32.85,
+      "url": "https://jhomes.to-kousya.or.jp/search/jkknet/service/akiyaJyoukenStartInit",
+      "jkk_id": "4080020_0001",
+      "first_seen_at": "2026-12-03T02:22:56.281753"
+    }
+  },
   "consecutive_failures": 0,
   "failure_notified": false
 }
