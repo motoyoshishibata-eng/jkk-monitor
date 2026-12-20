@@ -1,6 +1,6 @@
 {
-  "last_checked_at": "2026-12-19T23:57:39.042090",
+  "last_checked_at": "2026-12-20T01:27:21.945244",
   "known_listings": {},
-  "consecutive_failures": 18,
-  "failure_notified": true
+  "consecutive_failures": 0,
+  "failure_notified": false
 }
