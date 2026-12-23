@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-23T13:37:29.342315",
+  "last_checked_at": "2026-12-23T13:48:02.244180",
   "known_listings": {
     "jkk:4080020_0000": {
       "name": "小金井貫井",
@@ -13,6 +13,6 @@
       "first_seen_at": "2026-12-23T03:43:46.468477"
     }
   },
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "failure_notified": false
 }
