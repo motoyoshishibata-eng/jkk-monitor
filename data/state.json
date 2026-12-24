@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-24T04:49:05.801601",
+  "last_checked_at": "2026-12-24T04:57:57.844051",
   "known_listings": {
     "jkk:4080010_0000": {
       "name": "小金井本町",
@@ -24,6 +24,6 @@
       "first_seen_at": "2026-12-24T04:48:23.009797"
     }
   },
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "failure_notified": false
 }
